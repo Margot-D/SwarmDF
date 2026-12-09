@@ -94,6 +94,7 @@ def open_lompeosse_window(gui):
 
     gui.button_validation_metrics.pack(pady=2) # pack in bottom_panel_lompeosse panel
 
+
     gui.lompeosse_window.protocol("WM_DELETE_WINDOW", lambda: close_lompeosse_window(gui))
 
 def open_validation_window(gui):

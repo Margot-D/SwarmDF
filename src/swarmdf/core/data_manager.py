@@ -1,9 +1,7 @@
 """
 SwarmDF — Data collection module
 
-Retrieves multi-source datasets for data assimilation 
-and reconstruction of ionospheric electrodynamics.
-
+Retrieves multi-source datasets for data assimilation and reconstruction of ionospheric electrodynamics.
 """
 
 from tkinter import messagebox
