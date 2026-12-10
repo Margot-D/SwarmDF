@@ -3,14 +3,18 @@ __pycache__/
 .DS_Store
 
 swarmdf.egg-info/
+ 
+# data/*
+# !data/
+# !data/README.md
+# !data/sample_datasets/
+# !data/sample_datasets/**
 
-data/*
-!data/
-!data/README.md
-!data/sample_datasets/
-!data/sample_datasets/**
+build/ 
 
 outputs/
+
+article/ 
 
 my_swarmdf_script.py
 SwarmDF_script.py

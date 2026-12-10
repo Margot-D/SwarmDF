@@ -6,6 +6,9 @@
 ✔ potential warnings about availability, etc...
 ✔ sample datasets -->
 
+
+<!-- Regarding data documentation: make sure it is understandable for users not familiar with data sources. Explain what data is supported by SwarmDF, what the different data are, where it comes from/how we get it (source), and potentially give details on what to be careful with, what to know about the data etc… See if Fasil could help with that.  -->
+
 # Data documentation
 
 SwarmDF enables easy access to a variety of ionospheric and thermospheric datasets through automatic data retrieval and preprocessing. The user only needs to provide a start and end time; the SwarmDF data manager handles the downloading, preprocessing, and loading of the required daily data files for all supported datasets. This allows users to focus on scientific analysis rather than data acquisition and formatting.

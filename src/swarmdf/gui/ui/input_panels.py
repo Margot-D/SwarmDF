@@ -133,7 +133,7 @@ def build_input_panels(gui):
     # Link to data documentation TODO fix link!
     gui.link_data_docu = customtkinter.CTkLabel(gui.tabview.tab(tab2), text="Data documentation", text_color="green", cursor="hand2", font=FONT_NORMAL)
     gui.link_data_docu.grid(row=9, column=0, columnspan=2, padx=35, pady=(25, 0), sticky='nsew') #pady=(25, 5)
-    gui.link_data_docu.bind("<Button-1>", lambda e: webbrowser.open(""))
+    gui.link_data_docu.bind("<Button-1>", lambda e: webbrowser.open("https://github.com/Margot-D/SwarmDF/blob/master/src/swarmdf/data/README.md"))
 
     # TAB 3: Conductance method
 

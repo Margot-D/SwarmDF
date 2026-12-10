@@ -1,15 +1,13 @@
 """
 SwarmDF command-line entry point.
 
-Run the full SwarmDF pipeline from a terminal or script without
-launching the graphical interface.
+Run the full SwarmDF pipeline from a terminal or script without launching the graphical interface.
 
-A SwarmDFConfig object is required. The pipeline can be executed 
-using either:
+A SwarmDFConfig object is required. The pipeline can be executed using either:
 - a YAML configuration file (see `examples/config.yaml`): 
     python run_swarmdf.py --config config.yaml
 - demo mode:
-    python run_swarmdf.py --demo
+    python run_swarmdf.py --demo #TODO fix ?
 
 Returns
 -------
@@ -33,8 +31,7 @@ def save_results(results, path):
 def load_config(path):
     """
     Load a YAML configuration file into a SwarmDFConfig object.
-    User-defined parameters override the default configuration,
-    while unspecified parameters retain their default values.
+    User-defined parameters override the default configuration, while unspecified parameters retain their default values.
     """
 
     with open(path, "r") as f:
@@ -65,8 +62,7 @@ def load_config(path):
 def load_plot_settings(path):
     """
     Load a YAML configuration file into a SwarmDFPlotSettings object.
-    User-defined parameters override the default configuration,
-    while unspecified parameters retain their default values.
+    User-defined parameters override the default configuration, while unspecified parameters retain their default values.
     """
    
     with open(path, "r") as f:
